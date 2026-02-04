@@ -1,0 +1,40 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+.env/
+.env.local
+.venv/
+
+# ===== Model Files (optional if you DON’T want large file on GitHub) =====
+# Keep model if hackathon requires it in repo
+# model/*.pth
+# model/*.pt
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== System =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
+# ===== Frontend =====
+node_modules/
+dist/
+.cache/
+
+# ===== Temporary Files =====
+temp_*.png
+output_*.png
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== Colab / Notebook Copies =====
+colab_notebooks/

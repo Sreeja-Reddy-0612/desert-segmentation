@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+.container {
+    display: flex;            /* MAGIC LINE FOR SIDE BY SIDE */
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    width: 350px;
+    height: 350px;
+    border: 1px solid #aaa;
+    margin-top: 10px;
+    object-fit: contain;
+}
